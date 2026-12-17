@@ -1,0 +1,37 @@
+{
+ "final": {
+  "method": "PSO",
+  "seq_len": 36,
+  "seed": 1,
+  "hidden": 64,
+  "layers": 1,
+  "dropout": 0.256,
+  "lr": 0.01,
+  "val_rmse": 4413.50915373656,
+  "train": {
+   "rmse": 7400.692294156131,
+   "mape": 7.673343460780877
+  },
+  "test": {
+   "rmse": 5243.81148040817,
+   "mape": 9.793374672233226
+  }
+ },
+ "seasonal_naive_test": {
+  "rmse": 7749.588983689425,
+  "mape": 12.899019928767586
+ },
+ "forecast": {
+  "rmse": 9553.728326137745,
+  "mape": 20.63751057858471,
+  "seasonal_naive_rmse": 1891.714755091506,
+  "seasonal_naive_mape": 3.269963901900683
+ },
+ "split": {
+  "train": "Jan 1973-Jan 2020",
+  "test": "Feb 2020-Apr 2025",
+  "n_test": 63,
+  "train_mean": 78164.0137982301,
+  "test_mean": 46286.63944444444
+ }
+}

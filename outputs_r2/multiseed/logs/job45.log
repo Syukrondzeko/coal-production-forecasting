@@ -1,0 +1,7 @@
+start job 45: level GA L=12 s=0 at 425s
+eval seed=100 val=5465.2 test MAPE=11.09% epochs=39
+eval seed=101 val=5413.4 test MAPE=12.65% epochs=36
+eval seed=102 val=5606.8 test MAPE=14.21% epochs=27
+eval seed=103 val=5454.4 test MAPE=18.82% epochs=26
+eval seed=104 val=5824.4 test MAPE=30.27% epochs=11
+DONE job 45 mean val=5552.8

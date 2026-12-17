@@ -1,0 +1,7 @@
+start job 6: diff PSO L=36 s=0 at 68s
+eval seed=100 val=4529.4 test MAPE=6.17% epochs=39
+eval seed=101 val=4412.7 test MAPE=5.80% epochs=83
+eval seed=102 val=4432.1 test MAPE=5.90% epochs=63
+eval seed=103 val=4410.8 test MAPE=5.74% epochs=87
+eval seed=104 val=4419.9 test MAPE=5.82% epochs=48
+DONE job 6 mean val=4441.0

@@ -1,0 +1,7 @@
+start job 27: level GA L=24 s=0 at 295s
+eval seed=100 val=6969.6 test MAPE=29.31% epochs=11
+eval seed=101 val=5917.8 test MAPE=20.33% epochs=33
+eval seed=102 val=5951.6 test MAPE=22.86% epochs=25
+eval seed=103 val=5242.4 test MAPE=9.20% epochs=34
+eval seed=104 val=5354.2 test MAPE=14.63% epochs=33
+DONE job 27 mean val=5887.1

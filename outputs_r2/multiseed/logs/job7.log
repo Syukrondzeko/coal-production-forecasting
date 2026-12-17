@@ -1,0 +1,7 @@
+start job 7: diff PSO L=36 s=1 at 86s
+eval seed=100 val=4420.9 test MAPE=5.63% epochs=44
+eval seed=101 val=4410.3 test MAPE=5.80% epochs=35
+eval seed=102 val=4419.6 test MAPE=5.93% epochs=32
+eval seed=103 val=4408.8 test MAPE=5.81% epochs=46
+eval seed=104 val=4414.9 test MAPE=5.68% epochs=42
+DONE job 7 mean val=4414.9

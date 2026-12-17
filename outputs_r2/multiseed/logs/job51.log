@@ -1,0 +1,7 @@
+start job 51: level PSO L=12 s=0 at 457s
+eval seed=100 val=4949.1 test MAPE=14.29% epochs=20
+eval seed=101 val=5171.4 test MAPE=9.47% epochs=15
+eval seed=102 val=5233.5 test MAPE=9.94% epochs=15
+eval seed=103 val=4860.6 test MAPE=14.05% epochs=21
+eval seed=104 val=5092.7 test MAPE=9.15% epochs=20
+DONE job 51 mean val=5061.5

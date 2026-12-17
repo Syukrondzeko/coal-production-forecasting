@@ -1,0 +1,7 @@
+start job 42: diff PSO L=12 s=0 at 403s
+eval seed=100 val=4634.3 test MAPE=6.37% epochs=16
+eval seed=101 val=4427.2 test MAPE=5.96% epochs=100
+eval seed=102 val=4515.4 test MAPE=6.13% epochs=45
+eval seed=103 val=4549.5 test MAPE=6.28% epochs=35
+eval seed=104 val=4427.0 test MAPE=5.94% epochs=57
+DONE job 42 mean val=4510.7

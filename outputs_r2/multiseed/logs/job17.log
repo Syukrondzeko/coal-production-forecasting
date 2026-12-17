@@ -1,0 +1,7 @@
+start job 17: level PSO L=36 s=2 at 190s
+eval seed=100 val=5856.8 test MAPE=7.44% epochs=18
+eval seed=101 val=7106.7 test MAPE=43.07% epochs=11
+eval seed=102 val=6006.9 test MAPE=15.24% epochs=21
+eval seed=103 val=5902.3 test MAPE=8.63% epochs=16
+eval seed=104 val=5624.3 test MAPE=10.14% epochs=24
+DONE job 17 mean val=6099.4

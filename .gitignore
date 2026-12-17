@@ -1,0 +1,14 @@
+__pycache__/
+.DS_Store
+outputs/runs_quick/
+outputs/diff/runs_quick/
+kaggle_r2/smoke/
+kaggle_r2/output/
+kaggle_r2/kernel_L*/
+kaggle_r2/kernel_ms/
+kaggle_r3/smoke/
+kaggle_r3/output/
+kaggle_r3/kernel_L*/
+*.png
+*.pdf
+*.jpg

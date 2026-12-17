@@ -1,0 +1,7 @@
+start job 9: level GA L=36 s=0 at 102s
+eval seed=100 val=6081.2 test MAPE=32.34% epochs=11
+eval seed=101 val=5886.3 test MAPE=8.20% epochs=22
+eval seed=102 val=6111.6 test MAPE=8.61% epochs=26
+eval seed=103 val=5893.7 test MAPE=8.42% epochs=38
+eval seed=104 val=5678.8 test MAPE=9.59% epochs=37
+DONE job 9 mean val=5930.3

@@ -1,0 +1,7 @@
+start job 1: diff GA L=36 s=1 at 12s
+eval seed=100 val=4419.2 test MAPE=5.62% epochs=36
+eval seed=101 val=4411.0 test MAPE=5.84% epochs=35
+eval seed=102 val=4413.0 test MAPE=5.75% epochs=38
+eval seed=103 val=4416.2 test MAPE=5.83% epochs=39
+eval seed=104 val=4408.6 test MAPE=5.76% epochs=44
+DONE job 1 mean val=4413.6

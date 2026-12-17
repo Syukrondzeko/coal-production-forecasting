@@ -1,0 +1,7 @@
+start job 33: level PSO L=24 s=0 at 329s
+eval seed=100 val=5204.3 test MAPE=14.44% epochs=29
+eval seed=101 val=5329.3 test MAPE=14.03% epochs=36
+eval seed=102 val=5247.7 test MAPE=13.16% epochs=22
+eval seed=103 val=5406.4 test MAPE=9.79% epochs=25
+eval seed=104 val=5320.8 test MAPE=10.22% epochs=24
+DONE job 33 mean val=5301.7

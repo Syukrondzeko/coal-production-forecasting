@@ -1,0 +1,7 @@
+Grid search  L=36 seed=0 {'hidden': 64, 'layers': 1, 'dropout': 0.2, 'lr': 0.01} val=4493.1 test MAPE=10.20% time=114s unique=36
+GA           L=36 seed=0 {'hidden': 57, 'layers': 1, 'dropout': 0.273, 'lr': 0.00022454905991317237} val=5200.6 test MAPE=31.58% time=46s unique=21
+GA           L=36 seed=1 {'hidden': 47, 'layers': 1, 'dropout': 0.246, 'lr': 0.008756045496449691} val=4461.8 test MAPE=11.10% time=75s unique=27
+GA           L=36 seed=2 {'hidden': 25, 'layers': 2, 'dropout': 0.233, 'lr': 0.0018465828533266652} val=5456.9 test MAPE=30.99% time=68s unique=21
+PSO          L=36 seed=0 {'hidden': 50, 'layers': 1, 'dropout': 0.258, 'lr': 0.0001365215721624691} val=5179.9 test MAPE=27.95% time=84s unique=36
+PSO          L=36 seed=1 {'hidden': 64, 'layers': 1, 'dropout': 0.256, 'lr': 0.01} val=4413.5 test MAPE=9.79% time=93s unique=35
+PSO          L=36 seed=2 {'hidden': 30, 'layers': 1, 'dropout': 0.247, 'lr': 0.00020541912869346434} val=5226.6 test MAPE=23.08% time=88s unique=36

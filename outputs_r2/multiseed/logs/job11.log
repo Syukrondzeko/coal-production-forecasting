@@ -1,0 +1,7 @@
+start job 11: level GA L=36 s=2 at 132s
+eval seed=100 val=5887.3 test MAPE=25.93% epochs=17
+eval seed=101 val=7550.7 test MAPE=42.73% epochs=12
+eval seed=102 val=6527.3 test MAPE=17.99% epochs=25
+eval seed=103 val=5605.1 test MAPE=14.05% epochs=27
+eval seed=104 val=6055.9 test MAPE=22.72% epochs=25
+DONE job 11 mean val=6325.2

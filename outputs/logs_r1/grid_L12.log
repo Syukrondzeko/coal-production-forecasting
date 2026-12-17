@@ -1,0 +1,2 @@
+Grid search  L=12 seed=1 {'hidden': 64, 'layers': 2, 'dropout': 0.2, 'lr': 0.01} val=4690.8 test MAPE=9.18% time=41s unique=36
+Grid search  L=12 seed=2 {'hidden': 64, 'layers': 2, 'dropout': 0.2, 'lr': 0.01} val=4601.2 test MAPE=10.44% time=47s unique=36

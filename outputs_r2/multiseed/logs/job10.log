@@ -1,0 +1,7 @@
+start job 10: level GA L=36 s=1 at 132s
+eval seed=100 val=5116.7 test MAPE=13.18% epochs=26
+eval seed=101 val=4822.4 test MAPE=11.14% epochs=29
+eval seed=102 val=5361.0 test MAPE=11.93% epochs=21
+eval seed=103 val=5032.0 test MAPE=7.64% epochs=22
+eval seed=104 val=4668.7 test MAPE=7.92% epochs=46
+DONE job 10 mean val=5000.2

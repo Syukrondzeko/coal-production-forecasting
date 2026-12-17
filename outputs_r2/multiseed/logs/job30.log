@@ -1,0 +1,7 @@
+start job 30: level Grid search L=24 s=0 at 326s
+eval seed=100 val=5215.8 test MAPE=8.50% epochs=27
+eval seed=101 val=4802.6 test MAPE=7.86% epochs=29
+eval seed=102 val=4988.6 test MAPE=10.42% epochs=15
+eval seed=103 val=5038.3 test MAPE=10.63% epochs=29
+eval seed=104 val=5084.5 test MAPE=12.10% epochs=24
+DONE job 30 mean val=5026.0

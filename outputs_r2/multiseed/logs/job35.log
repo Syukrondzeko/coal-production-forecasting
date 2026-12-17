@@ -1,0 +1,7 @@
+start job 35: level PSO L=24 s=2 at 353s
+eval seed=100 val=7235.0 test MAPE=32.43% epochs=24
+eval seed=101 val=5998.3 test MAPE=28.78% epochs=22
+eval seed=102 val=5505.2 test MAPE=23.45% epochs=24
+eval seed=103 val=8193.4 test MAPE=22.44% epochs=21
+eval seed=104 val=6016.1 test MAPE=27.02% epochs=22
+DONE job 35 mean val=6589.6

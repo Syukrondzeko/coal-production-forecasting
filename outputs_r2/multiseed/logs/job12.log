@@ -1,0 +1,7 @@
+start job 12: level Grid search L=36 s=0 at 158s
+eval seed=100 val=5700.9 test MAPE=25.49% epochs=17
+eval seed=101 val=4900.7 test MAPE=9.66% epochs=22
+eval seed=102 val=4895.6 test MAPE=12.44% epochs=20
+eval seed=103 val=4742.5 test MAPE=9.15% epochs=26
+eval seed=104 val=5020.4 test MAPE=9.02% epochs=28
+DONE job 12 mean val=5052.0

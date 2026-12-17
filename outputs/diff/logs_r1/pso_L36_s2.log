@@ -1,0 +1,1 @@
+PSO          L=36 seed=2 {'hidden': 38, 'layers': 2, 'dropout': 0.261, 'lr': 0.0024200920458884593} val=4150.6 test MAPE=5.77% time=193s unique=36

@@ -1,0 +1,136 @@
+{
+ "seq_len": 24,
+ "python": "3.13.18",
+ "cpus": 4,
+ "probe": "probe: 5 epochs (hidden 64, 2 layers, L=36) in 8.3s, threads 1 torch 2.11.0+cpu",
+ "results": [
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 0,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 1,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 2,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 2,
+   "status": "done"
+  },
+  {
+   "target": "diff",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 2,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "Grid search",
+   "seed": 2,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "PSO",
+   "seed": 2,
+   "status": "done"
+  },
+  {
+   "target": "level",
+   "seq_len": 24,
+   "method": "GA",
+   "seed": 2,
+   "status": "done"
+  }
+ ],
+ "total_wall_s": 823.6778974533081,
+ "lscpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           46 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\nCPU family:                              6\nModel:                                   79\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\nStepping:                                0\nBogoMIPS:                                4400.32\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch pti ssbd ibrs ibpb stibp fsgsbase tsc_adjust bmi1 hle avx2 smep bmi2 erms invpcid rtm rdseed adx smap xsaveopt arat md_clear arch_capabilities\nHypervisor vendor:                       KVM\nVirtualization type:                     full\nL1d cache:                               64 KiB (2 instances)\nL1i cache:                               64 KiB (2 instances)\nL2 cache:  "
+}

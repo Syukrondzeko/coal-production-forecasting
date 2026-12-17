@@ -1,0 +1,32 @@
+[{"stream_name":"stderr","time":1.113455906,"data":"/kaggle/src/script.py:20: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.113538721,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(BLOB)), mode=\"r:gz\").extractall(SRC)\n"}
+,{"stream_name":"stdout","time":20.029660237,"data":"probe: 5 epochs (hidden 64, 2 layers, L=36) in 8.3s, threads 1 torch 2.11.0+cpu\n"}
+,{"stream_name":"stdout","time":302.223638109,"data":"[5 min] done=6 running=4 evaluations so far=252\n"}
+,{"stream_name":"stdout","time":482.406815126,"data":"[speed check] 388 evaluations in 8.0 min -\u003e projected 13 min for all 18 searches\n"}
+,{"stream_name":"stdout","time":602.5390587,"data":"[10 min] done=12 running=4 evaluations so far=490\n"}
+,{"stream_name":"stdout","time":824.77845151,"data":"diff_Grid_search_L24_s0: done DONE diff Grid search L=24 s=0 val=4040.2 test MAPE=5.72% time=203s trained=36 epochs=1403\n"}
+,{"stream_name":"stdout","time":824.778601339,"data":"diff_PSO_L24_s0: done DONE diff PSO L=24 s=0 val=4410.7 test MAPE=5.86% time=210s trained=36 epochs=1756\n"}
+,{"stream_name":"stdout","time":824.778620863,"data":"diff_GA_L24_s0: done DONE diff GA L=24 s=0 val=4406.9 test MAPE=5.86% time=137s trained=19 epochs=1285\n"}
+,{"stream_name":"stdout","time":824.778675654,"data":"level_Grid_search_L24_s0: done DONE level Grid search L=24 s=0 val=4632.4 test MAPE=8.92% time=176s trained=36 epochs=1077\n"}
+,{"stream_name":"stdout","time":824.778752408,"data":"level_PSO_L24_s0: done DONE level PSO L=24 s=0 val=5092.8 test MAPE=14.58% time=108s trained=36 epochs=801\n"}
+,{"stream_name":"stdout","time":824.778851007,"data":"level_GA_L24_s0: done DONE level GA L=24 s=0 val=5267.5 test MAPE=16.12% time=59s trained=21 epochs=528\n"}
+,{"stream_name":"stdout","time":824.779001734,"data":"diff_Grid_search_L24_s1: done DONE diff Grid search L=24 s=1 val=4045.4 test MAPE=6.07% time=229s trained=36 epochs=1490\n"}
+,{"stream_name":"stdout","time":824.779706706,"data":"diff_PSO_L24_s1: done DONE diff PSO L=24 s=1 val=4407.7 test MAPE=5.74% time=220s trained=35 epochs=1444\n"}
+,{"stream_name":"stdout","time":824.779727224,"data":"diff_GA_L24_s1: done DONE diff GA L=24 s=1 val=4408.8 test MAPE=5.76% time=148s trained=28 epochs=1075\n"}
+,{"stream_name":"stdout","time":824.779733521,"data":"level_Grid_search_L24_s1: done DONE level Grid search L=24 s=1 val=4778.7 test MAPE=8.86% time=122s trained=36 epochs=800\n"}
+,{"stream_name":"stdout","time":824.779743365,"data":"level_PSO_L24_s1: done DONE level PSO L=24 s=1 val=4663.1 test MAPE=9.97% time=139s trained=35 epochs=920\n"}
+,{"stream_name":"stdout","time":824.779749156,"data":"level_GA_L24_s1: done DONE level GA L=24 s=1 val=4664.6 test MAPE=9.85% time=112s trained=27 epochs=825\n"}
+,{"stream_name":"stdout","time":824.779754371,"data":"diff_Grid_search_L24_s2: done DONE diff Grid search L=24 s=2 val=3955.9 test MAPE=5.90% time=240s trained=36 epochs=1548\n"}
+,{"stream_name":"stdout","time":824.779759904,"data":"diff_PSO_L24_s2: done DONE diff PSO L=24 s=2 val=4412.6 test MAPE=5.84% time=251s trained=36 epochs=1507\n"}
+,{"stream_name":"stdout","time":824.779765175,"data":"diff_GA_L24_s2: done DONE diff GA L=24 s=2 val=4419.5 test MAPE=5.80% time=165s trained=24 epochs=861\n"}
+,{"stream_name":"stdout","time":824.779783694,"data":"level_Grid_search_L24_s2: done DONE level Grid search L=24 s=2 val=4477.1 test MAPE=15.11% time=143s trained=36 epochs=911\n"}
+,{"stream_name":"stdout","time":824.779927895,"data":"level_PSO_L24_s2: done DONE level PSO L=24 s=2 val=5648.2 test MAPE=20.44% time=82s trained=36 epochs=699\n"}
+,{"stream_name":"stdout","time":824.780031213,"data":"level_GA_L24_s2: done DONE level GA L=24 s=2 val=5544.4 test MAPE=11.15% time=52s trained=23 epochs=439\n"}
+,{"stream_name":"stdout","time":824.826421966,"data":"finished: 18/18 searches in 13.7 min\n"}
+,{"stream_name":"stderr","time":827.870592604,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":827.870628994,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":828.234849782,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":828.234879065,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":829.316280331,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":830.753100311,"data":"[NbConvertApp] Writing 333653 bytes to __results__.html\n"}
+]

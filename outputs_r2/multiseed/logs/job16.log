@@ -1,0 +1,7 @@
+start job 16: level PSO L=36 s=1 at 186s
+eval seed=100 val=5813.6 test MAPE=33.59% epochs=11
+eval seed=101 val=4762.1 test MAPE=8.29% epochs=38
+eval seed=102 val=4718.9 test MAPE=7.36% epochs=42
+eval seed=103 val=4715.5 test MAPE=9.45% epochs=38
+eval seed=104 val=4919.5 test MAPE=9.53% epochs=46
+DONE job 16 mean val=4985.9

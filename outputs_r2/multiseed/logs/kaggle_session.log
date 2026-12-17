@@ -1,0 +1,12 @@
+[{"stream_name":"stderr","time":1.341621802,"data":"/kaggle/src/script.py:19: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.341743714,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(BLOB)), mode=\"r:gz\").extractall(SRC)\n"}
+,{"stream_name":"stdout","time":301.724476853,"data":"[5 min] done=25 running=4 trainings so far=133\n"}
+,{"stream_name":"stdout","time":482.288590995,"data":"[speed check] 269 trainings in 8.0 min -\u003e projected 8 min\n"}
+,{"stream_name":"stdout","time":486.292903607,"data":"finished: 54/54 jobs in 8.1 min\n"}
+,{"stream_name":"stderr","time":489.503728408,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":489.50376914,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":489.93978832,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":489.939845418,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":491.081324978,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":492.575521557,"data":"[NbConvertApp] Writing 324700 bytes to __results__.html\n"}
+]

@@ -1,0 +1,7 @@
+start job 40: diff Grid search L=12 s=1 at 395s
+eval seed=100 val=4425.5 test MAPE=5.71% epochs=32
+eval seed=101 val=4041.5 test MAPE=5.66% epochs=55
+eval seed=102 val=4502.8 test MAPE=6.18% epochs=17
+eval seed=103 val=4423.5 test MAPE=5.77% epochs=38
+eval seed=104 val=4510.1 test MAPE=6.23% epochs=14
+DONE job 40 mean val=4380.7

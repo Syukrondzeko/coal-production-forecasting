@@ -1,0 +1,46 @@
+{
+ "final": {
+  "diff": {
+   "target": "diff",
+   "seq_len": 36,
+   "method": "Grid search",
+   "search_seed": 2,
+   "hidden": 64,
+   "layers": 2,
+   "dropout": 0.3,
+   "lr": 0.01,
+   "search_val": 3914.361961695764,
+   "val_mean": 4253.932168441352,
+   "val_sd": 217.30290788277262,
+   "val_min": 3982.598349273727,
+   "val_max": 4414.745979766358,
+   "test_mape_mean": 5.769415512497217,
+   "test_mape_sd": 0.11945641006768605,
+   "test_rmse_mean": 3286.884251570706,
+   "ens_val_rmse": 4184.271415287535,
+   "ens_test_rmse": 3220.5498368434132,
+   "ens_test_mape": 5.597565431559777
+  },
+  "level": {
+   "target": "level",
+   "seq_len": 24,
+   "method": "PSO",
+   "search_seed": 1,
+   "hidden": 53,
+   "layers": 1,
+   "dropout": 0.241,
+   "lr": 0.009451290619749373,
+   "search_val": 4663.14458470169,
+   "val_mean": 4902.67735444699,
+   "val_sd": 126.57429802849848,
+   "val_min": 4712.542545023004,
+   "val_max": 5046.3058826814895,
+   "test_mape_mean": 13.875831133088246,
+   "test_mape_sd": 3.2758346825806925,
+   "test_rmse_mean": 6975.077498726064,
+   "ens_val_rmse": 4853.109650586341,
+   "ens_test_rmse": 6937.033169893505,
+   "ens_test_mape": 13.783297405582404
+  }
+ }
+}

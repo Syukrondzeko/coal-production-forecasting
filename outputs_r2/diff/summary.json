@@ -1,0 +1,37 @@
+{
+ "final": {
+  "method": "Grid search",
+  "seq_len": 12,
+  "seed": 1,
+  "hidden": 40,
+  "layers": 2,
+  "dropout": 0.3,
+  "lr": 0.01,
+  "val_rmse": 3912.8705415729237,
+  "train": {
+   "rmse": 5704.565337452976,
+   "mape": 5.8571807722378955
+  },
+  "test": {
+   "rmse": 3153.1548195793894,
+   "mape": 5.925100581855641
+  }
+ },
+ "seasonal_naive_test": {
+  "rmse": 7749.588983689425,
+  "mape": 12.899019928767586
+ },
+ "forecast": {
+  "rmse": 1643.3882504735125,
+  "mape": 2.9320475157015555,
+  "seasonal_naive_rmse": 1891.714755091506,
+  "seasonal_naive_mape": 3.269963901900683
+ },
+ "split": {
+  "train": "Jan 1973-Jan 2020",
+  "test": "Feb 2020-Apr 2025",
+  "n_test": 63,
+  "train_mean": 78164.0137982301,
+  "test_mean": 46286.63944444444
+ }
+}

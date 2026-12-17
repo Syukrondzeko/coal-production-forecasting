@@ -1,0 +1,7 @@
+start job 29: level GA L=24 s=2 at 311s
+eval seed=100 val=6028.9 test MAPE=35.19% epochs=12
+eval seed=101 val=6949.5 test MAPE=24.74% epochs=27
+eval seed=102 val=9594.5 test MAPE=11.59% epochs=13
+eval seed=103 val=10585.7 test MAPE=13.10% epochs=12
+eval seed=104 val=10699.1 test MAPE=13.79% epochs=12
+DONE job 29 mean val=8771.6

@@ -1,0 +1,7 @@
+start job 15: level PSO L=36 s=0 at 172s
+eval seed=100 val=5329.0 test MAPE=25.51% epochs=17
+eval seed=101 val=5453.0 test MAPE=24.66% epochs=30
+eval seed=102 val=5341.2 test MAPE=16.74% epochs=42
+eval seed=103 val=4901.7 test MAPE=13.98% epochs=34
+eval seed=104 val=5215.5 test MAPE=18.66% epochs=22
+DONE job 15 mean val=5248.1

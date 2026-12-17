@@ -1,0 +1,7 @@
+start job 25: diff PSO L=24 s=1 at 266s
+eval seed=100 val=4435.4 test MAPE=5.97% epochs=24
+eval seed=101 val=4420.7 test MAPE=5.90% epochs=31
+eval seed=102 val=4413.4 test MAPE=5.82% epochs=34
+eval seed=103 val=4431.5 test MAPE=5.95% epochs=32
+eval seed=104 val=4409.7 test MAPE=5.74% epochs=48
+DONE job 25 mean val=4422.1

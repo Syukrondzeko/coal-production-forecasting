@@ -1,0 +1,7 @@
+start job 28: level GA L=24 s=1 at 297s
+eval seed=100 val=4835.0 test MAPE=9.77% epochs=44
+eval seed=101 val=4805.1 test MAPE=10.22% epochs=39
+eval seed=102 val=4955.6 test MAPE=9.30% epochs=26
+eval seed=103 val=4977.1 test MAPE=12.13% epochs=23
+eval seed=104 val=5040.8 test MAPE=8.77% epochs=24
+DONE job 28 mean val=4922.7
