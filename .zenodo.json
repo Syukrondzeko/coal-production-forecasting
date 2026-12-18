@@ -1,0 +1,14 @@
+{
+  "title": "Monthly U.S. coal production: LSTM hyperparameter search (code, data and run logs)",
+  "upload_type": "software",
+  "description": "Code, input data and run logs for tuning LSTM forecasters of monthly U.S. coal production with grid search, random search, a genetic algorithm and particle swarm optimization, and for comparing the tuned networks with naive, seasonal naive, SARIMA and ETS forecasts, including a rolling-origin evaluation. The input series is the U.S. Energy Information Administration (EIA) Monthly Energy Review, Table 6.1, coal production (series CLPRPUS), as downloaded on 24 November 2026 and 18 December 2026 (public domain; source: EIA). Every search stores its full history, hyperparameters, validation and test errors and timings.",
+  "creators": [
+    {"name": "Syukron, Muhamad", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0009-0007-3336-9540"},
+    {"name": "Nurrifki, M. Iqbal", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0009-0009-6463-7100"},
+    {"name": "Inayah, Ghina Zulfa", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0009-0006-5183-5894"}
+  ],
+  "license": "MIT",
+  "version": "1.0",
+  "access_right": "open",
+  "keywords": ["coal production", "LSTM", "hyperparameter optimization", "time series forecasting"]
+}
