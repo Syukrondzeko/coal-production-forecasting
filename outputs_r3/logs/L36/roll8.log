@@ -1,0 +1,7 @@
+start roll job 8: L36_c0_Gridsearch L=36 origin=2023-05-01 at 1428s
+eval seed=100 epochs=52
+eval seed=101 epochs=37
+eval seed=102 epochs=36
+eval seed=103 epochs=21
+eval seed=104 epochs=59
+DONE roll job 8

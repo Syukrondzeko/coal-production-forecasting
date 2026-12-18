@@ -1,0 +1,7 @@
+start roll job 4: L12_c0_Randomsearch L=12 origin=2024-05-01 at 934s
+eval seed=100 epochs=27
+eval seed=101 epochs=39
+eval seed=102 epochs=40
+eval seed=103 epochs=30
+eval seed=104 epochs=31
+DONE roll job 4

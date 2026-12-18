@@ -1,0 +1,7 @@
+start roll job 21: L12_c1_PSO L=12 origin=2020-05-01 at 1066s
+eval seed=100 epochs=17
+eval seed=101 epochs=11
+eval seed=102 epochs=23
+eval seed=103 epochs=15
+eval seed=104 epochs=30
+DONE roll job 21

@@ -1,0 +1,7 @@
+start roll job 3: L36_c3_Randomsearch L=36 origin=2025-05-01 at 1315s
+eval seed=100 epochs=36
+eval seed=101 epochs=23
+eval seed=102 epochs=13
+eval seed=103 epochs=23
+eval seed=104 epochs=16
+DONE roll job 3

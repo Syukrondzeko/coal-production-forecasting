@@ -1,0 +1,58 @@
+start PSO L=24 s=1 threads=1 at 364s
+eval 1 val=4602.4 new=True epochs=11 elapsed=8.6s
+eval 2 val=4594.2 new=True epochs=20 elapsed=11.2s
+eval 3 val=4453.9 new=True epochs=55 elapsed=17.9s
+eval 4 val=4454.2 new=True epochs=55 elapsed=27.9s
+eval 5 val=4622.7 new=True epochs=26 elapsed=30.7s
+eval 6 val=4035.9 new=True epochs=33 elapsed=36.4s
+eval 7 val=4504.2 new=True epochs=30 elapsed=44.9s
+eval 8 val=4425.2 new=True epochs=40 elapsed=49.5s
+eval 9 val=4408.2 new=True epochs=43 elapsed=56.0s
+eval 10 val=4413.8 new=True epochs=68 elapsed=71.7s
+eval 11 val=4504.4 new=True epochs=44 elapsed=75.7s
+eval 12 val=4495.2 new=True epochs=34 elapsed=80.8s
+eval 13 val=4504.4 new=True epochs=22 elapsed=91.6s
+eval 14 val=4402.8 new=True epochs=34 elapsed=96.3s
+eval 15 val=4084.3 new=True epochs=27 elapsed=100.6s
+eval 16 val=4432.9 new=True epochs=45 elapsed=114.8s
+eval 17 val=4442.5 new=True epochs=42 elapsed=120.0s
+eval 18 val=4495.2 new=False epochs=34 elapsed=120.0s
+eval 19 val=4040.8 new=True epochs=33 elapsed=124.7s
+eval 20 val=3907.5 new=True epochs=40 elapsed=131.4s
+eval 21 val=4425.2 new=True epochs=20 elapsed=135.2s
+eval 22 val=4431.5 new=True epochs=34 elapsed=140.1s
+eval 23 val=4402.8 new=True epochs=38 elapsed=145.3s
+eval 24 val=4428.3 new=True epochs=16 elapsed=147.9s
+eval 25 val=4473.6 new=True epochs=17 elapsed=150.8s
+eval 26 val=4885.6 new=True epochs=24 elapsed=155.1s
+eval 27 val=4475.7 new=True epochs=25 elapsed=159.8s
+eval 28 val=4504.9 new=True epochs=38 elapsed=172.4s
+eval 29 val=4471.4 new=True epochs=20 elapsed=175.5s
+eval 30 val=4481.7 new=True epochs=21 elapsed=178.6s
+eval 31 val=4472.2 new=True epochs=57 elapsed=188.3s
+eval 32 val=4513.0 new=True epochs=36 elapsed=193.9s
+eval 33 val=4459.5 new=True epochs=23 elapsed=196.8s
+eval 34 val=4427.1 new=True epochs=25 elapsed=205.8s
+eval 35 val=4885.6 new=False epochs=24 elapsed=205.8s
+eval 36 val=4522.5 new=True epochs=33 elapsed=211.9s
+eval 37 val=4127.2 new=True epochs=71 elapsed=227.7s
+eval 38 val=4378.2 new=True epochs=59 elapsed=237.0s
+eval 39 val=4473.6 new=False epochs=17 elapsed=237.0s
+eval 40 val=4497.2 new=True epochs=29 elapsed=248.3s
+eval 41 val=4465.1 new=True epochs=18 elapsed=251.8s
+eval 42 val=4509.6 new=True epochs=34 elapsed=258.7s
+eval 43 val=4391.7 new=True epochs=18 elapsed=262.3s
+eval 44 val=4492.8 new=True epochs=15 elapsed=264.6s
+eval 45 val=4020.7 new=True epochs=85 elapsed=282.1s
+eval 46 val=4430.9 new=True epochs=33 elapsed=294.7s
+eval 47 val=4455.4 new=True epochs=26 elapsed=298.6s
+eval 48 val=4408.9 new=True epochs=34 elapsed=304.3s
+eval 49 val=4415.0 new=True epochs=28 elapsed=309.8s
+eval 50 val=4514.8 new=True epochs=19 elapsed=313.3s
+eval 51 val=4002.2 new=True epochs=45 elapsed=322.7s
+fresh seed=100 val=4439.9 test MAPE=5.55%
+fresh seed=101 val=4543.4 test MAPE=6.24%
+fresh seed=102 val=4524.9 test MAPE=6.32%
+fresh seed=103 val=4513.9 test MAPE=6.21%
+fresh seed=104 val=4423.6 test MAPE=5.74%
+DONE PSO L=24 s=1 val(prop)=3907.5 val(trained)=3907.5 proposals=51 trained=48 time=323s

@@ -1,0 +1,7 @@
+start roll job 7: L36_c3_Randomsearch L=36 origin=2024-05-01 at 1402s
+eval seed=100 epochs=13
+eval seed=101 epochs=15
+eval seed=102 epochs=31
+eval seed=103 epochs=19
+eval seed=104 epochs=37
+DONE roll job 7

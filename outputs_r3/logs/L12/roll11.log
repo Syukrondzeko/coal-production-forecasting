@@ -1,0 +1,7 @@
+start roll job 11: L12_c3_Gridsearch L=12 origin=2023-05-01 at 982s
+eval seed=100 epochs=17
+eval seed=101 epochs=21
+eval seed=102 epochs=41
+eval seed=103 epochs=73
+eval seed=104 epochs=19
+DONE roll job 11

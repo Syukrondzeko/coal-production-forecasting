@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":1.480740052,"data":"/kaggle/src/script.py:71: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":1.480804011,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(BLOB)), mode=\"r:gz\").extractall(SRC)\n"}
+,{"stream_name":"stdout","time":23.973941142,"data":"probe: 5 epochs (hidden 64, 2 layers, L=36, lr 0.1) in 9.4s, threads 1 torch 2.11.0+cpu\n"}
+,{"stream_name":"stdout","time":324.144812334,"data":"[searches 5 min] done=1 running=4 evaluations so far=236\n"}
+,{"stream_name":"stdout","time":624.460523931,"data":"[searches 10 min] done=4 running=4 evaluations so far=409\n"}
+,{"stream_name":"stdout","time":924.83144434,"data":"[searches 15 min] done=8 running=4 evaluations so far=592\n"}
+,{"stream_name":"stdout","time":1225.118555715,"data":"[searches 20 min] done=11 running=1 evaluations so far=695\n"}
+,{"stream_name":"stdout","time":1265.145322374,"data":"Grid_search_L24_s0: done DONE Grid search L=24 s=0 val(prop)=4007.6 val(trained)=4007.6 proposals=48 trained=48 time=301s\n"}
+,{"stream_name":"stdout","time":1265.145387164,"data":"Random_search_L24_s0: done DONE Random search L=24 s=0 val(prop)=4087.8 val(trained)=4087.8 proposals=48 trained=48 time=302s\n"}
+,{"stream_name":"stdout","time":1265.145574241,"data":"PSO_L24_s0: done DONE PSO L=24 s=0 val(prop)=3991.5 val(trained)=3991.5 proposals=49 trained=48 time=200s\n"}
+,{"stream_name":"stdout","time":1265.145766311,"data":"GA_L24_s0: done DONE GA L=24 s=0 val(prop)=4408.9 val(trained)=3917.0 proposals=93 trained=48 time=364s\n"}
+,{"stream_name":"stdout","time":1265.145892933,"data":"Grid_search_L24_s1: done DONE Grid search L=24 s=1 val(prop)=4045.4 val(trained)=4045.4 proposals=48 trained=48 time=394s\n"}
+,{"stream_name":"stdout","time":1265.146230244,"data":"Random_search_L24_s1: done DONE Random search L=24 s=1 val(prop)=4035.9 val(trained)=4035.9 proposals=48 trained=48 time=291s\n"}
+,{"stream_name":"stdout","time":1265.146257291,"data":"PSO_L24_s1: done DONE PSO L=24 s=1 val(prop)=3907.5 val(trained)=3907.5 proposals=51 trained=48 time=323s\n"}
+,{"stream_name":"stdout","time":1265.146459315,"data":"GA_L24_s1: done DONE GA L=24 s=1 val(prop)=4003.9 val(trained)=3982.9 proposals=76 trained=48 time=226s\n"}
+,{"stream_name":"stdout","time":1265.147834879,"data":"Grid_search_L24_s2: done DONE Grid search L=24 s=2 val(prop)=3955.9 val(trained)=3955.9 proposals=48 trained=48 time=377s\n"}
+,{"stream_name":"stdout","time":1265.147854711,"data":"Random_search_L24_s2: done DONE Random search L=24 s=2 val(prop)=3985.9 val(trained)=3985.9 proposals=48 trained=48 time=369s\n"}
+,{"stream_name":"stdout","time":1265.147860691,"data":"PSO_L24_s2: done DONE PSO L=24 s=2 val(prop)=3983.2 val(trained)=3983.2 proposals=48 trained=48 time=298s\n"}
+,{"stream_name":"stdout","time":1265.147866268,"data":"GA_L24_s2: done DONE GA L=24 s=2 val(prop)=4410.1 val(trained)=4022.5 proposals=90 trained=48 time=388s\n"}
+,{"stream_name":"stdout","time":1265.158212301,"data":"rolling origin: 4 configurations x 6 origins = 24 jobs\n"}
+,{"stream_name":"stdout","time":1565.599250486,"data":"[rolling 26 min] done=21 running=3 evaluations so far=114\n"}
+,{"stream_name":"stdout","time":1599.644170209,"data":"roll0: done DONE roll job 0\n"}
+,{"stream_name":"stdout","time":1599.644253949,"data":"roll1: done DONE roll job 1\n"}
+,{"stream_name":"stdout","time":1599.644264069,"data":"roll2: done DONE roll job 2\n"}
+,{"stream_name":"stdout","time":1599.644305728,"data":"roll3: done DONE roll job 3\n"}
+,{"stream_name":"stdout","time":1599.644502954,"data":"roll4: done DONE roll job 4\n"}
+,{"stream_name":"stdout","time":1599.64504627,"data":"roll5: done DONE roll job 5\n"}
+,{"stream_name":"stdout","time":1599.645095775,"data":"roll6: done DONE roll job 6\n"}
+,{"stream_name":"stdout","time":1599.64510332,"data":"roll7: done DONE roll job 7\n"}
+,{"stream_name":"stdout","time":1599.645108773,"data":"roll8: done DONE roll job 8\n"}
+,{"stream_name":"stdout","time":1599.645113825,"data":"roll9: done DONE roll job 9\n"}
+,{"stream_name":"stdout","time":1599.64511861,"data":"roll10: done DONE roll job 10\n"}
+,{"stream_name":"stdout","time":1599.645170055,"data":"roll11: done DONE roll job 11\n"}
+,{"stream_name":"stdout","time":1599.645281577,"data":"roll12: done DONE roll job 12\n"}
+,{"stream_name":"stdout","time":1599.645451134,"data":"roll13: done DONE roll job 13\n"}
+,{"stream_name":"stdout","time":1599.645462006,"data":"roll14: done DONE roll job 14\n"}
+,{"stream_name":"stdout","time":1599.645666603,"data":"roll15: done DONE roll job 15\n"}
+,{"stream_name":"stdout","time":1599.645771203,"data":"roll16: done DONE roll job 16\n"}
+,{"stream_name":"stdout","time":1599.646028854,"data":"roll17: done DONE roll job 17\n"}
+,{"stream_name":"stdout","time":1599.646039595,"data":"roll18: done DONE roll job 18\n"}
+,{"stream_name":"stdout","time":1599.646138426,"data":"roll19: done DONE roll job 19\n"}
+,{"stream_name":"stdout","time":1599.646383621,"data":"roll20: done DONE roll job 20\n"}
+,{"stream_name":"stdout","time":1599.646462155,"data":"roll21: done DONE roll job 21\n"}
+,{"stream_name":"stdout","time":1599.646562045,"data":"roll22: done DONE roll job 22\n"}
+,{"stream_name":"stdout","time":1599.646721379,"data":"roll23: done DONE roll job 23\n"}
+,{"stream_name":"stdout","time":1599.648037803,"data":"finished: phase 1 12/12, phase 2 24/24 in 26.6 min\n"}
+,{"stream_name":"stderr","time":1603.419117474,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1603.419155769,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1603.974461451,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1603.974513045,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1605.353785858,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1607.124724341,"data":"[NbConvertApp] Writing 344423 bytes to __results__.html\n"}
+]

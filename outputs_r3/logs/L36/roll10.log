@@ -1,0 +1,7 @@
+start roll job 10: L36_c2_PSO L=36 origin=2023-05-01 at 1456s
+eval seed=100 epochs=19
+eval seed=101 epochs=34
+eval seed=102 epochs=39
+eval seed=103 epochs=22
+eval seed=104 epochs=41
+DONE roll job 10

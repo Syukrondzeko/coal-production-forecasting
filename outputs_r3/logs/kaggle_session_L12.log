@@ -1,0 +1,51 @@
+[{"stream_name":"stderr","time":0.969090979,"data":"/kaggle/src/script.py:71: DeprecationWarning: Python 3.14 will, by default, filter extracted tar archives and reject files or modify their metadata. Use the filter argument to control this behavior.\n"}
+,{"stream_name":"stderr","time":0.969155904,"data":"  tarfile.open(fileobj=io.BytesIO(base64.b64decode(BLOB)), mode=\"r:gz\").extractall(SRC)\n"}
+,{"stream_name":"stdout","time":17.815510229,"data":"probe: 5 epochs (hidden 64, 2 layers, L=36, lr 0.1) in 8.1s, threads 1 torch 2.11.0+cpu\n"}
+,{"stream_name":"stdout","time":318.013072633,"data":"[searches 5 min] done=3 running=4 evaluations so far=255\n"}
+,{"stream_name":"stdout","time":618.318600029,"data":"[searches 10 min] done=7 running=4 evaluations so far=483\n"}
+,{"stream_name":"stdout","time":910.616310571,"data":"stat_rolling: done DONE stat rolling at 617s\n"}
+,{"stream_name":"stdout","time":910.616363166,"data":"Grid_search_L12_s0: done DONE Grid search L=12 s=0 val(prop)=4404.0 val(trained)=4404.0 proposals=48 trained=48 time=174s\n"}
+,{"stream_name":"stdout","time":910.6165786,"data":"Random_search_L12_s0: done DONE Random search L=12 s=0 val(prop)=4057.8 val(trained)=4057.8 proposals=48 trained=48 time=202s\n"}
+,{"stream_name":"stdout","time":910.61667153,"data":"PSO_L12_s0: done DONE PSO L=12 s=0 val(prop)=3902.5 val(trained)=3902.5 proposals=48 trained=48 time=169s\n"}
+,{"stream_name":"stdout","time":910.616853472,"data":"GA_L12_s0: done DONE GA L=12 s=0 val(prop)=4405.3 val(trained)=4403.4 proposals=83 trained=48 time=119s\n"}
+,{"stream_name":"stdout","time":910.617064772,"data":"Grid_search_L12_s1: done DONE Grid search L=12 s=1 val(prop)=3912.9 val(trained)=3912.9 proposals=48 trained=48 time=171s\n"}
+,{"stream_name":"stdout","time":910.617192047,"data":"Random_search_L12_s1: done DONE Random search L=12 s=1 val(prop)=3865.2 val(trained)=3865.2 proposals=48 trained=48 time=198s\n"}
+,{"stream_name":"stdout","time":910.61733646,"data":"PSO_L12_s1: done DONE PSO L=12 s=1 val(prop)=3994.6 val(trained)=3994.6 proposals=48 trained=48 time=169s\n"}
+,{"stream_name":"stdout","time":910.617470089,"data":"GA_L12_s1: done DONE GA L=12 s=1 val(prop)=3885.8 val(trained)=3885.8 proposals=82 trained=48 time=225s\n"}
+,{"stream_name":"stdout","time":910.617590028,"data":"Grid_search_L12_s2: done DONE Grid search L=12 s=2 val(prop)=3991.2 val(trained)=3991.2 proposals=48 trained=48 time=211s\n"}
+,{"stream_name":"stdout","time":910.617716863,"data":"Random_search_L12_s2: done DONE Random search L=12 s=2 val(prop)=4004.6 val(trained)=4004.6 proposals=48 trained=48 time=198s\n"}
+,{"stream_name":"stdout","time":910.617847179,"data":"PSO_L12_s2: done DONE PSO L=12 s=2 val(prop)=3833.2 val(trained)=3833.2 proposals=48 trained=48 time=170s\n"}
+,{"stream_name":"stdout","time":910.618006514,"data":"GA_L12_s2: done DONE GA L=12 s=2 val(prop)=4109.1 val(trained)=3955.6 proposals=77 trained=48 time=178s\n"}
+,{"stream_name":"stdout","time":910.629064348,"data":"rolling origin: 4 configurations x 6 origins = 24 jobs\n"}
+,{"stream_name":"stdout","time":1106.859021425,"data":"roll0: done DONE roll job 0\n"}
+,{"stream_name":"stdout","time":1106.859075993,"data":"roll1: done DONE roll job 1\n"}
+,{"stream_name":"stdout","time":1106.859084991,"data":"roll2: done DONE roll job 2\n"}
+,{"stream_name":"stdout","time":1106.859092267,"data":"roll3: done DONE roll job 3\n"}
+,{"stream_name":"stdout","time":1106.85916322,"data":"roll4: done DONE roll job 4\n"}
+,{"stream_name":"stdout","time":1106.859226816,"data":"roll5: done DONE roll job 5\n"}
+,{"stream_name":"stdout","time":1106.859403312,"data":"roll6: done DONE roll job 6\n"}
+,{"stream_name":"stdout","time":1106.85953474,"data":"roll7: done DONE roll job 7\n"}
+,{"stream_name":"stdout","time":1106.859677267,"data":"roll8: done DONE roll job 8\n"}
+,{"stream_name":"stdout","time":1106.859764951,"data":"roll9: done DONE roll job 9\n"}
+,{"stream_name":"stdout","time":1106.859915646,"data":"roll10: done DONE roll job 10\n"}
+,{"stream_name":"stdout","time":1106.860063297,"data":"roll11: done DONE roll job 11\n"}
+,{"stream_name":"stdout","time":1106.860139557,"data":"roll12: done DONE roll job 12\n"}
+,{"stream_name":"stdout","time":1106.860298662,"data":"roll13: done DONE roll job 13\n"}
+,{"stream_name":"stdout","time":1106.860377535,"data":"roll14: done DONE roll job 14\n"}
+,{"stream_name":"stdout","time":1106.860522183,"data":"roll15: done DONE roll job 15\n"}
+,{"stream_name":"stdout","time":1106.860606398,"data":"roll16: done DONE roll job 16\n"}
+,{"stream_name":"stdout","time":1106.860736994,"data":"roll17: done DONE roll job 17\n"}
+,{"stream_name":"stdout","time":1106.860898049,"data":"roll18: done DONE roll job 18\n"}
+,{"stream_name":"stdout","time":1106.860979387,"data":"roll19: done DONE roll job 19\n"}
+,{"stream_name":"stdout","time":1106.861125756,"data":"roll20: done DONE roll job 20\n"}
+,{"stream_name":"stdout","time":1106.862030168,"data":"roll21: done DONE roll job 21\n"}
+,{"stream_name":"stdout","time":1106.862055956,"data":"roll22: done DONE roll job 22\n"}
+,{"stream_name":"stdout","time":1106.862061675,"data":"roll23: done DONE roll job 23\n"}
+,{"stream_name":"stdout","time":1106.862660051,"data":"finished: phase 1 13/13, phase 2 24/24 in 18.4 min\n"}
+,{"stream_name":"stderr","time":1109.565024995,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1109.565065613,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1109.853746256,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1109.853776387,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1110.802354735,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1111.97418594,"data":"[NbConvertApp] Writing 344423 bytes to __results__.html\n"}
+]

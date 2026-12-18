@@ -1,0 +1,7 @@
+start roll job 7: L12_c3_Gridsearch L=12 origin=2024-05-01 at 954s
+eval seed=100 epochs=60
+eval seed=101 epochs=15
+eval seed=102 epochs=43
+eval seed=103 epochs=42
+eval seed=104 epochs=23
+DONE roll job 7

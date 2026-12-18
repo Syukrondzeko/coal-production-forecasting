@@ -1,0 +1,7 @@
+start roll job 10: L12_c2_GA L=12 origin=2023-05-01 at 978s
+eval seed=100 epochs=49
+eval seed=101 epochs=66
+eval seed=102 epochs=37
+eval seed=103 epochs=57
+eval seed=104 epochs=47
+DONE roll job 10

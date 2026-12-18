@@ -1,0 +1,7 @@
+start roll job 17: L12_c1_PSO L=12 origin=2021-05-01 at 1032s
+eval seed=100 epochs=13
+eval seed=101 epochs=36
+eval seed=102 epochs=23
+eval seed=103 epochs=19
+eval seed=104 epochs=23
+DONE roll job 17

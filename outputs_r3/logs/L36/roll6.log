@@ -1,0 +1,7 @@
+start roll job 6: L36_c2_PSO L=36 origin=2024-05-01 at 1396s
+eval seed=100 epochs=35
+eval seed=101 epochs=41
+eval seed=102 epochs=52
+eval seed=103 epochs=36
+eval seed=104 epochs=22
+DONE roll job 6

@@ -1,0 +1,7 @@
+start roll job 21: L36_c1_GA L=36 origin=2020-05-01 at 1649s
+eval seed=100 epochs=19
+eval seed=101 epochs=28
+eval seed=102 epochs=11
+eval seed=103 epochs=31
+eval seed=104 epochs=35
+DONE roll job 21

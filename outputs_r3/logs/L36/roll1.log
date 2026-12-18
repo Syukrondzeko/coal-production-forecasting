@@ -1,0 +1,7 @@
+start roll job 1: L36_c1_GA L=36 origin=2025-05-01 at 1315s
+eval seed=100 epochs=46
+eval seed=101 epochs=67
+eval seed=102 epochs=25
+eval seed=103 epochs=16
+eval seed=104 epochs=15
+DONE roll job 1

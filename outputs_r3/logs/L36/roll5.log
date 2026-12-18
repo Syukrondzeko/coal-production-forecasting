@@ -1,0 +1,7 @@
+start roll job 5: L36_c1_GA L=36 origin=2024-05-01 at 1356s
+eval seed=100 epochs=17
+eval seed=101 epochs=39
+eval seed=102 epochs=44
+eval seed=103 epochs=28
+eval seed=104 epochs=24
+DONE roll job 5

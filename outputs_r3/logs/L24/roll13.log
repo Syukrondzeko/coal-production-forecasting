@@ -1,0 +1,7 @@
+start roll job 13: L24_c1_PSO L=24 origin=2022-05-01 at 1401s
+eval seed=100 epochs=15
+eval seed=101 epochs=90
+eval seed=102 epochs=41
+eval seed=103 epochs=15
+eval seed=104 epochs=51
+DONE roll job 13

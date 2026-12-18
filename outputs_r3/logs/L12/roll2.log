@@ -1,0 +1,7 @@
+start roll job 2: L12_c2_GA L=12 origin=2025-05-01 at 914s
+eval seed=100 epochs=30
+eval seed=101 epochs=19
+eval seed=102 epochs=42
+eval seed=103 epochs=69
+eval seed=104 epochs=37
+DONE roll job 2

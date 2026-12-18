@@ -1,0 +1,7 @@
+start roll job 13: L12_c1_PSO L=12 origin=2022-05-01 at 1004s
+eval seed=100 epochs=12
+eval seed=101 epochs=30
+eval seed=102 epochs=22
+eval seed=103 epochs=17
+eval seed=104 epochs=22
+DONE roll job 13

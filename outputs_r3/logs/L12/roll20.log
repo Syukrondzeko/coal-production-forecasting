@@ -1,0 +1,7 @@
+start roll job 20: L12_c0_Randomsearch L=12 origin=2020-05-01 at 1062s
+eval seed=100 epochs=17
+eval seed=101 epochs=25
+eval seed=102 epochs=50
+eval seed=103 epochs=15
+eval seed=104 epochs=21
+DONE roll job 20

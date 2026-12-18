@@ -1,0 +1,7 @@
+start roll job 17: L36_c1_GA L=36 origin=2021-05-01 at 1561s
+eval seed=100 epochs=32
+eval seed=101 epochs=90
+eval seed=102 epochs=53
+eval seed=103 epochs=28
+eval seed=104 epochs=31
+DONE roll job 17

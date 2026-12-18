@@ -1,0 +1,55 @@
+start Grid search L=12 s=0 threads=1 at 21s
+eval 1 val=4544.9 new=True epochs=100 elapsed=6.7s
+eval 2 val=4535.5 new=True epochs=30 elapsed=8.2s
+eval 3 val=4429.5 new=True epochs=31 elapsed=9.6s
+eval 4 val=4491.4 new=True epochs=17 elapsed=10.5s
+eval 5 val=4670.7 new=True epochs=71 elapsed=13.8s
+eval 6 val=4536.7 new=True epochs=16 elapsed=14.6s
+eval 7 val=4426.9 new=True epochs=38 elapsed=16.4s
+eval 8 val=4408.0 new=True epochs=53 elapsed=18.9s
+eval 9 val=4561.2 new=True epochs=51 elapsed=23.0s
+eval 10 val=4522.6 new=True epochs=16 elapsed=24.3s
+eval 11 val=4411.8 new=True epochs=36 elapsed=27.2s
+eval 12 val=4505.1 new=True epochs=15 elapsed=28.3s
+eval 13 val=4578.3 new=True epochs=50 elapsed=32.4s
+eval 14 val=4523.7 new=True epochs=16 elapsed=33.7s
+eval 15 val=4412.0 new=True epochs=38 elapsed=36.7s
+eval 16 val=4488.7 new=True epochs=17 elapsed=38.0s
+eval 17 val=4521.6 new=True epochs=34 elapsed=40.2s
+eval 18 val=4502.3 new=True epochs=33 elapsed=42.3s
+eval 19 val=4428.8 new=True epochs=29 elapsed=44.2s
+eval 20 val=4414.7 new=True epochs=18 elapsed=45.4s
+eval 21 val=4520.3 new=True epochs=53 elapsed=48.8s
+eval 22 val=4454.0 new=True epochs=68 elapsed=53.2s
+eval 23 val=4414.4 new=True epochs=28 elapsed=55.1s
+eval 24 val=4465.6 new=True epochs=17 elapsed=56.2s
+eval 25 val=4540.1 new=True epochs=24 elapsed=59.2s
+eval 26 val=4485.5 new=True epochs=76 elapsed=68.6s
+eval 27 val=4509.4 new=True epochs=15 elapsed=70.6s
+eval 28 val=4504.5 new=True epochs=22 elapsed=81.5s
+eval 29 val=4540.3 new=True epochs=20 elapsed=84.1s
+eval 30 val=4493.9 new=True epochs=67 elapsed=92.7s
+eval 31 val=4412.5 new=True epochs=44 elapsed=98.2s
+eval 32 val=4504.6 new=True epochs=27 elapsed=101.7s
+eval 33 val=4588.7 new=True epochs=27 elapsed=104.0s
+eval 34 val=4476.6 new=True epochs=79 elapsed=111.0s
+eval 35 val=4421.5 new=True epochs=29 elapsed=113.5s
+eval 36 val=4491.3 new=True epochs=27 elapsed=115.9s
+eval 37 val=4589.4 new=True epochs=37 elapsed=119.2s
+eval 38 val=4526.6 new=True epochs=53 elapsed=124.0s
+eval 39 val=4410.8 new=True epochs=36 elapsed=127.1s
+eval 40 val=4404.0 new=True epochs=24 elapsed=129.3s
+eval 41 val=4541.0 new=True epochs=28 elapsed=135.2s
+eval 42 val=4541.3 new=True epochs=17 elapsed=138.6s
+eval 43 val=4417.1 new=True epochs=50 elapsed=149.1s
+eval 44 val=4504.4 new=True epochs=20 elapsed=154.2s
+eval 45 val=4541.2 new=True epochs=21 elapsed=158.6s
+eval 46 val=4533.1 new=True epochs=21 elapsed=163.1s
+eval 47 val=4500.8 new=True epochs=20 elapsed=167.3s
+eval 48 val=4504.4 new=True epochs=18 elapsed=174.1s
+fresh seed=100 val=4507.2 test MAPE=6.19%
+fresh seed=101 val=4232.3 test MAPE=6.69%
+fresh seed=102 val=4068.0 test MAPE=5.58%
+fresh seed=103 val=4420.1 test MAPE=5.90%
+fresh seed=104 val=4437.3 test MAPE=5.95%
+DONE Grid search L=12 s=0 val(prop)=4404.0 val(trained)=4404.0 proposals=48 trained=48 time=174s

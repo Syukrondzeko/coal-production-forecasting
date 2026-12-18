@@ -1,0 +1,7 @@
+start roll job 22: L36_c2_PSO L=36 origin=2020-05-01 at 1655s
+eval seed=100 epochs=24
+eval seed=101 epochs=17
+eval seed=102 epochs=35
+eval seed=103 epochs=16
+eval seed=104 epochs=21
+DONE roll job 22

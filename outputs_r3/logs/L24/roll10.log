@@ -1,0 +1,7 @@
+start roll job 10: L24_c2_Gridsearch L=24 origin=2023-05-01 at 1369s
+eval seed=100 epochs=53
+eval seed=101 epochs=48
+eval seed=102 epochs=57
+eval seed=103 epochs=37
+eval seed=104 epochs=43
+DONE roll job 10

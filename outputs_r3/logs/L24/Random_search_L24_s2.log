@@ -1,0 +1,55 @@
+start Random search L=24 s=2 threads=1 at 705s
+eval 1 val=4572.9 new=True epochs=22 elapsed=5.3s
+eval 2 val=4527.9 new=True epochs=28 elapsed=14.9s
+eval 3 val=4524.8 new=True epochs=28 elapsed=21.6s
+eval 4 val=4502.6 new=True epochs=21 elapsed=27.8s
+eval 5 val=4528.8 new=True epochs=16 elapsed=35.1s
+eval 6 val=4496.8 new=True epochs=16 elapsed=38.3s
+eval 7 val=4506.7 new=True epochs=13 elapsed=41.6s
+eval 8 val=4410.9 new=True epochs=49 elapsed=46.9s
+eval 9 val=4487.6 new=True epochs=63 elapsed=65.3s
+eval 10 val=4514.2 new=True epochs=24 elapsed=71.3s
+eval 11 val=4418.4 new=True epochs=50 elapsed=91.3s
+eval 12 val=4537.2 new=True epochs=21 elapsed=94.6s
+eval 13 val=4426.5 new=True epochs=99 elapsed=107.3s
+eval 14 val=4504.7 new=True epochs=26 elapsed=117.2s
+eval 15 val=4532.7 new=True epochs=20 elapsed=122.9s
+eval 16 val=4611.2 new=True epochs=20 elapsed=124.9s
+eval 17 val=4507.7 new=True epochs=25 elapsed=128.8s
+eval 18 val=4505.3 new=True epochs=15 elapsed=133.6s
+eval 19 val=4517.8 new=True epochs=15 elapsed=139.3s
+eval 20 val=4425.0 new=True epochs=52 elapsed=149.3s
+eval 21 val=4404.7 new=True epochs=51 elapsed=153.9s
+eval 22 val=4407.3 new=True epochs=57 elapsed=158.7s
+eval 23 val=4560.2 new=True epochs=18 elapsed=160.9s
+eval 24 val=4598.2 new=True epochs=20 elapsed=164.0s
+eval 25 val=4566.4 new=True epochs=43 elapsed=169.6s
+eval 26 val=4456.6 new=True epochs=100 elapsed=183.9s
+eval 27 val=4536.9 new=True epochs=18 elapsed=190.7s
+eval 28 val=4558.3 new=True epochs=16 elapsed=195.0s
+eval 29 val=4483.4 new=True epochs=26 elapsed=202.9s
+eval 30 val=4421.9 new=True epochs=42 elapsed=210.4s
+eval 31 val=4451.5 new=True epochs=100 elapsed=220.7s
+eval 32 val=4440.2 new=True epochs=44 elapsed=232.1s
+eval 33 val=4425.0 new=True epochs=43 elapsed=239.4s
+eval 34 val=4423.4 new=True epochs=52 elapsed=249.0s
+eval 35 val=4578.6 new=True epochs=16 elapsed=251.3s
+eval 36 val=4406.3 new=True epochs=69 elapsed=258.6s
+eval 37 val=4468.6 new=True epochs=16 elapsed=260.1s
+eval 38 val=4510.4 new=True epochs=73 elapsed=275.0s
+eval 39 val=4530.0 new=True epochs=30 elapsed=279.6s
+eval 40 val=3985.9 new=True epochs=57 elapsed=296.4s
+eval 41 val=4469.9 new=True epochs=68 elapsed=307.4s
+eval 42 val=4420.0 new=True epochs=43 elapsed=319.2s
+eval 43 val=4454.0 new=True epochs=58 elapsed=330.6s
+eval 44 val=4526.2 new=True epochs=52 elapsed=342.4s
+eval 45 val=4024.6 new=True epochs=31 elapsed=350.3s
+eval 46 val=4530.3 new=True epochs=20 elapsed=356.1s
+eval 47 val=4520.4 new=True epochs=32 elapsed=360.0s
+eval 48 val=4518.5 new=True epochs=30 elapsed=368.9s
+fresh seed=100 val=4424.5 test MAPE=5.77%
+fresh seed=101 val=4421.8 test MAPE=5.81%
+fresh seed=102 val=4502.3 test MAPE=6.18%
+fresh seed=103 val=4405.2 test MAPE=5.59%
+fresh seed=104 val=4439.8 test MAPE=5.96%
+DONE Random search L=24 s=2 val(prop)=3985.9 val(trained)=3985.9 proposals=48 trained=48 time=369s

@@ -1,0 +1,7 @@
+start roll job 5: L12_c1_PSO L=12 origin=2024-05-01 at 944s
+eval seed=100 epochs=16
+eval seed=101 epochs=29
+eval seed=102 epochs=22
+eval seed=103 epochs=18
+eval seed=104 epochs=16
+DONE roll job 5

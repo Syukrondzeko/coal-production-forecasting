@@ -1,0 +1,7 @@
+start roll job 23: L24_c3_Randomsearch L=24 origin=2020-05-01 at 1537s
+eval seed=100 epochs=20
+eval seed=101 epochs=37
+eval seed=102 epochs=49
+eval seed=103 epochs=20
+eval seed=104 epochs=48
+DONE roll job 23

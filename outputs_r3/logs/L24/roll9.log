@@ -1,0 +1,7 @@
+start roll job 9: L24_c1_PSO L=24 origin=2023-05-01 at 1363s
+eval seed=100 epochs=23
+eval seed=101 epochs=30
+eval seed=102 epochs=34
+eval seed=103 epochs=15
+eval seed=104 epochs=25
+DONE roll job 9

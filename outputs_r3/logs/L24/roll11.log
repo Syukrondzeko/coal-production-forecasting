@@ -1,0 +1,7 @@
+start roll job 11: L24_c3_Randomsearch L=24 origin=2023-05-01 at 1369s
+eval seed=100 epochs=35
+eval seed=101 epochs=59
+eval seed=102 epochs=47
+eval seed=103 epochs=35
+eval seed=104 epochs=50
+DONE roll job 11

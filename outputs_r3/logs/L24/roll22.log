@@ -1,0 +1,7 @@
+start roll job 22: L24_c2_Gridsearch L=24 origin=2020-05-01 at 1520s
+eval seed=100 epochs=36
+eval seed=101 epochs=39
+eval seed=102 epochs=37
+eval seed=103 epochs=44
+eval seed=104 epochs=40
+DONE roll job 22

@@ -1,0 +1,7 @@
+start roll job 18: L36_c2_PSO L=36 origin=2021-05-01 at 1599s
+eval seed=100 epochs=68
+eval seed=101 epochs=68
+eval seed=102 epochs=35
+eval seed=103 epochs=25
+eval seed=104 epochs=23
+DONE roll job 18

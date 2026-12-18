@@ -1,0 +1,7 @@
+start roll job 14: L36_c2_PSO L=36 origin=2022-05-01 at 1515s
+eval seed=100 epochs=26
+eval seed=101 epochs=99
+eval seed=102 epochs=59
+eval seed=103 epochs=69
+eval seed=104 epochs=47
+DONE roll job 14

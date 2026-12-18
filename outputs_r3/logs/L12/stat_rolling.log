@@ -1,0 +1,7 @@
+eval origin 2020-05-01: SARIMA(0, 1, 2)(1, 1, 1, 12) (95s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.0s)
+eval origin 2021-05-01: SARIMA(1, 1, 1)(1, 1, 1, 12) (94s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.2s)
+eval origin 2022-05-01: SARIMA(1, 1, 1)(1, 1, 1, 12) (100s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.2s)
+eval origin 2023-05-01: SARIMA(1, 1, 1)(1, 1, 1, 12) (96s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.2s)
+eval origin 2024-05-01: SARIMA(1, 1, 1)(1, 1, 1, 12) (99s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.3s)
+eval origin 2025-05-01: SARIMA(1, 1, 2)(1, 1, 1, 12) (99s), ETS {'error': 'add', 'trend': None, 'damped_trend': False, 'seasonal': 'mul'} (2.2s)
+DONE stat rolling at 617s

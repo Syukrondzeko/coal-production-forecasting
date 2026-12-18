@@ -1,0 +1,7 @@
+start roll job 15: L24_c3_Randomsearch L=24 origin=2022-05-01 at 1429s
+eval seed=100 epochs=55
+eval seed=101 epochs=55
+eval seed=102 epochs=34
+eval seed=103 epochs=14
+eval seed=104 epochs=76
+DONE roll job 15
