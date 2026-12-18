@@ -2,14 +2,17 @@
 selection, test-period benchmarks and Diebold-Mariano tests, rolling-origin evaluation, 12-month forecasts.
 Writes outputs_r3/{searches.csv, by_method.csv, rolling_by_model.csv, summary_r3.json}.
 """
-import glob, json
+import glob, json, os
 import numpy as np
 import pandas as pd
 from scipy import stats
 
 O = "outputs_r3"
 FULL = pd.read_csv("data/processed/us_coal_production_monthly_full.csv", parse_dates=["Date"]).set_index("Date").Production
-SB = json.load(open("outputs/stat_benchmarks.json"))       # SARIMA/ETS chosen and fitted on Jan 1973 - Jan 2020
+# SARIMA/ETS chosen and fitted on Jan 1973 - Jan 2020; SARIMA with the orders of differencing fixed before AIC
+# selection (sarima_differencing.py) when that file exists, otherwise the original selection over D in {0, 1}
+SBF = "outputs/stat_benchmarks_sarima_fixed_d.json"
+SB = json.load(open(SBF if os.path.exists(SBF) else "outputs/stat_benchmarks.json"))
 ORDER = ["Grid search", "Random search", "GA", "PSO"]
 
 
@@ -106,7 +109,8 @@ fd = pd.date_range("2025-05-01", periods=12, freq="MS"); a12 = FULL.reindex(fd).
 nr = np.array([f["forecast12_no_refit"] for f in F])
 
 # ---- rolling origin ----
-stat = json.load(open(f"{O}/roll/stat_rolling.json"))
+STF = f"{O}/roll/stat_rolling_sarima_fixed_d.json"
+stat = json.load(open(STF if os.path.exists(STF) else f"{O}/roll/stat_rolling.json"))
 ST = {s["origin"]: s for s in stat}
 roll = [json.load(open(f)) for f in sorted(glob.glob(f"{O}/roll/L*.json"))]
 rrows, series = [], {}

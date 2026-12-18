@@ -38,9 +38,12 @@ downloads, data up to December 2024 are final and data from January 2025 onwards
 - **Search space:** hidden units 16–64, layers 1–2, dropout 0.2–0.3, learning rate on a log scale. Grid:
   hidden 16/40/64, layers 1/2, dropout 0.2/0.3, learning rate 0.0001/0.001/0.01 (and 0.1 in `outputs_r3/`).
   PSO: w = 0.7, c1 = c2 = 1.5, velocity limit 20% of each range. GA: tournament size 2, blend crossover 0.8,
-  Gaussian mutation 0.2, one elite. Repeated proposals are answered from a cache without retraining.
+  Gaussian mutation 0.2 per gene (sd 10% of the range), one elite. Repeated proposals are answered from a cache
+  without retraining; every candidate of a search is trained with the same seed, so the cache changes cost, not results.
 - **Benchmarks** (`stat_benchmarks.py`): naive, seasonal naive, SARIMA(p,1,q)(P,D,Q)12 and ETS chosen by AIC on
-  the training months; one-step test forecasts with fixed parameters.
+  the training months; one-step test forecasts with fixed parameters. `sarima_differencing.py` re-estimates SARIMA
+  with the orders of differencing fixed before the AIC selection (ADF test for d, STL seasonal strength > 0.64 for D);
+  `analyse_r3.py` uses these results when present.
 - **Combinations and tests** (`combine_dm.py`): LSTM + ETS/SARIMA averages; Diebold–Mariano tests on squared
   errors with the Harvey–Leybourne–Newbold correction.
 - **12-month forecast** (`refit_forecast.py`): the selected configuration retrained on January 1973 – April 2025
@@ -61,6 +64,11 @@ refit_forecast.py    retrain the selected configuration on all data, 12-month fo
 stat_benchmarks.py   SARIMA and ETS
 combine_dm.py        forecast combinations and Diebold-Mariano tests
 analyse_multiseed.py multi-seed re-evaluation summary
+analyse_r3.py        widened-space runs: both budget views, selection, benchmarks, rolling origin -> outputs_r3/
+sarima_differencing.py SARIMA with d and D fixed by tests before AIC selection
+review_checks.py     Diebold-Mariano details (Holm, absolute percentage errors, without 2020), LSTM refit on all
+                     pre-test months, Spearman on RMSE, rolling origin by horizon -> outputs_r3/checks.json and
+                     outputs_r3/monthly_forecasts.csv (monthly forecasts of every model)
 kaggle_r2/, kaggle_r3/  build the Kaggle CPU scripts used for outputs_r2/ and outputs_r3/ (one session per input length)
 ```
 

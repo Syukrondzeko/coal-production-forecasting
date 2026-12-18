@@ -1,6 +1,8 @@
-torch
-numpy
-pandas
-scipy
-scikit-learn
-statsmodels
+# versions used: LSTM runs on Kaggle (Python 3.13, torch 2.11); SARIMA, checks and tests locally
+# (Python 3.11, numpy 2.4, pandas 3.1, scipy 1.17, scikit-learn 1.9, statsmodels 0.15)
+torch>=2.11
+numpy>=2.4
+pandas>=3.1
+scipy>=1.17
+scikit-learn>=1.9
+statsmodels>=0.15

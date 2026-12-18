@@ -8,7 +8,7 @@
     {"name": "Inayah, Ghina Zulfa", "affiliation": "Institut Teknologi Sepuluh Nopember", "orcid": "0009-0006-5183-5894"}
   ],
   "license": "MIT",
-  "version": "1.0",
+  "version": "1.1",
   "access_right": "open",
   "keywords": ["coal production", "LSTM", "hyperparameter optimization", "time series forecasting"]
 }
