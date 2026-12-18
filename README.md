@@ -13,7 +13,7 @@ with naive, seasonal naive, SARIMA and ETS forecasts.
 | Files | `data/raw/EIA_MER_T06_01_raw.csv` (downloaded 24 November 2026, used for all runs); `data/raw/EIA_MER_T06_01_raw_2026-12-18.csv` (later download, identical for every month up to September 2026) |
 | Processed | `data/processed/us_coal_production_monthly_full.csv` (Date, Production), built by `prepare_data.py` |
 
-EIA data are in the public domain; please cite EIA as the source. EIA revises recent months: in these
+EIA data are in the public domain; please cite EIA as the source. The code is released under the MIT licence (`LICENSE`). EIA revises recent months: in these
 downloads, data up to December 2024 are final and data from January 2025 onwards are preliminary.
 
 ## Design
